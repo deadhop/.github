@@ -37,7 +37,12 @@ login form to attack, and it holds only a watch-only key, so it cannot spend wha
 | **Run** | [stack](https://github.com/deadhop/stack) | Docker Compose for production, and the regtest stack for development. Start here. |
 | | [server](https://github.com/deadhop/server) | The payment service, and the shared Rust crates |
 | | [wallet](https://github.com/deadhop/wallet) | The optional sweeper: send, PayJoin or CoinJoin to your cold wallet |
+| **Install** | [umbrel](https://github.com/deadhop/umbrel) | deadhop's community app store for umbrelOS |
+| | [deadhop-payments-startos](https://github.com/deadhop/deadhop-payments-startos) | deadhop payments, packaged for StartOS |
 | **Build** | [js](https://github.com/deadhop/js) | `@deadhop/client`, `react`, `solid`, `svelte`; the dashboard and the console |
+| | [client-py](https://github.com/deadhop/client-py) | Python client: create invoices from your backend and check they are paid |
+| | [client-go](https://github.com/deadhop/client-go) | Go client: the same, for Go |
+| | [client-rs](https://github.com/deadhop/client-rs) | Rust client: the same, for Rust |
 | **Tools** | [lnaddr](https://github.com/deadhop/lnaddr) | A Lightning address for a node with no public address |
 | | [relay](https://github.com/deadhop/relay) | A Nostr relay that carries one deadhop service's traffic and nothing else |
 | **Docs** | [site](https://github.com/deadhop/site) | https://deadhop.run and every component's docs |
@@ -52,13 +57,19 @@ docker compose up -d --build
 ```
 
 [Your first real payment](https://deadhop.run/docs/first-payment.html) walks through it on your
-own node. To add a pay button to an app:
+own node. On an Umbrel or a StartOS server, install the app instead:
+[Umbrel](https://deadhop.run/docs/deploy-umbrel.html) · [StartOS](https://deadhop.run/docs/deploy-startos.html).
+
+To add a pay button to an app:
 
 ```sh
 npm install @deadhop/client @deadhop/react   # or @deadhop/solid, @deadhop/svelte
 ```
 
-Working with a coding agent? Every repository ships skills for it:
+From a Python, Go or Rust backend, use [client-py](https://github.com/deadhop/client-py),
+[client-go](https://github.com/deadhop/client-go) or [client-rs](https://github.com/deadhop/client-rs).
+
+Working with a coding agent? The components ship skills for it:
 `npx skills add deadhop/stack` ([all of them](https://deadhop.run/docs/skills.html)).
 
 Everything is [MIT](https://github.com/deadhop/server/blob/main/LICENSE) licensed. Issues and
