@@ -51,6 +51,7 @@ login form to attack, and it holds only a watch-only key, so it cannot spend wha
 | | [client-rs](https://github.com/deadhop/client-rs) | Rust client: the same, for Rust |
 | **Tools** | [lnaddr](https://github.com/deadhop/lnaddr) | A Lightning address for a node with no public address |
 | | [relay](https://github.com/deadhop/relay) | A Nostr relay that carries one deadhop service's traffic and nothing else |
+| | [qc](https://github.com/deadhop/qc) | Quality gates for the deadhop repositories: scores Markdown prose with slop-guard and fails below a minimum |
 | **Docs** | [site](https://github.com/deadhop/site) | https://deadhop.run and every component's docs |
 | | [brand](https://github.com/deadhop/brand) | Logo, icons, fonts and the brand guide |
 
