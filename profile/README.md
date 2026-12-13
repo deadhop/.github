@@ -15,7 +15,13 @@ On-chain bitcoin payments from a service with no open port.
 
 </div>
 
-**deadhop is beta, there could be bugs, development is active.** deadhop runs next to your bitcoin node. It issues invoices, watches the chain and reports
+> [!WARNING]
+> **Beta.** deadhop is beta software, development is active, and there could be bugs. It has only
+> been tested with small amounts: start small, with sums you can afford to lose. The optional
+> sweeper ([wallet](https://github.com/deadhop/wallet)) is alpha, an earlier stage still. Known problems
+> are in each repository's open issues; please report anything else you find.
+
+deadhop runs next to your bitcoin node. It issues invoices, watches the chain and reports
 payments, much as BTCPay Server does for simple invoicing. It never listens on a port:
 customers and operators reach it only through Nostr relays, end-to-end encrypted, using
 [ContextVM](https://contextvm.org) (MCP over Nostr). There is no IP address, HTTP endpoint or
