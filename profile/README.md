@@ -15,7 +15,7 @@ On-chain bitcoin payments from a service with no open port.
 
 </div>
 
-deadhop runs next to your bitcoin node. It issues invoices, watches the chain and reports
+**deadhop is beta, there could be bugs, development is active.** deadhop runs next to your bitcoin node. It issues invoices, watches the chain and reports
 payments, much as BTCPay Server does for simple invoicing. It never listens on a port:
 customers and operators reach it only through Nostr relays, end-to-end encrypted, using
 [ContextVM](https://contextvm.org) (MCP over Nostr). There is no IP address, HTTP endpoint or
