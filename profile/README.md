@@ -45,6 +45,7 @@ login form to attack, and it holds only a watch-only key, so it cannot spend wha
 | | [wallet](https://github.com/deadhop/wallet) | The optional sweeper: send, PayJoin or CoinJoin to your cold wallet |
 | **Install** | [umbrel](https://github.com/deadhop/umbrel) | deadhop's community app store for umbrelOS |
 | | [deadhop-payments-startos](https://github.com/deadhop/deadhop-payments-startos) | deadhop payments, packaged for StartOS |
+| | [deadhop-lnaddr-startos](https://github.com/deadhop/deadhop-lnaddr-startos) | deadhop lnaddr, packaged for StartOS |
 | **Build** | [js](https://github.com/deadhop/js) | `@deadhop/client`, `react`, `solid`, `svelte`; the dashboard and the console |
 | | [client-py](https://github.com/deadhop/client-py) | Python client: create invoices from your backend and check they are paid |
 | | [client-go](https://github.com/deadhop/client-go) | Go client: the same, for Go |
